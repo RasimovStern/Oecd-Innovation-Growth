@@ -86,7 +86,18 @@ python src/fitted_graphs.py
 
 ## Citation
 
-If you use this code or data, please cite the thesis (see `CITATION.cff`). Data: World Bank, World Development Indicators (CC BY 4.0).
+If you use this code or data, please cite the thesis. GitHub's "Cite this repository" button (from `CITATION.cff`) gives APA and BibTeX; the BibTeX is also here:
+
+```bibtex
+@mastersthesis{huseynov2026innovation,
+  author = {Huseynov, Ramiz},
+  title  = {The Impact of Innovation on the Development of High Value-Added Industrial Enterprises and on Economic Growth in the Conditions of Globalization},
+  school = {Vilnius Gediminas Technical University (VILNIUS TECH)},
+  year   = {2026}
+}
+```
+
+Data: World Bank, World Development Indicators (CC BY 4.0).
 
 ## License
 
